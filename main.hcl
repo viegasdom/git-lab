@@ -1,5 +1,5 @@
 resource "lab" "main" {
-  title       = "Brand New Day"
+  title       = "Brand New Dayds"
   description = "Outline the lab's learning objectives, topics, and prerequisites."
 
   layout = resource.layout.single_panel
